@@ -89,10 +89,11 @@
           <h3>Education</h3>
           <p class="edu-school">University of Virginia</p>
           <p class="edu-degree">B.S. Computer Science &amp; Mathematics</p>
-          <p class="edu-meta">Expected May 2029 · GPA 4.0 · SAT 1560</p>
+          <p class="edu-meta">Expected May 2028 · GPA 4.0 · SAT 1560</p>
           <p class="edu-courses">
             Data Structures &amp; Algorithms, Software Development, Computer
-            Systems, Discrete Math, Probability, Linear Algebra
+            Systems, Discrete Math, Probability, Linear Algebra, Differential
+            Equations, Multivariable Calculus
           </p>
         </div>
       </div>
@@ -111,9 +112,9 @@
             <h3>Software Developer Intern</h3>
             <p class="timeline-org">Booz Allen Hamilton · McLean, VA</p>
             <ul>
-              <li>Built a reusable <strong>real-time safety gate</strong> for LLM-driven humanoids, validating task-planning intents and execution-layer motion commands at two checkpoints with deterministic rules and AWS Bedrock judging.</li>
-              <li>Shipped a React/TypeScript operator console (10 panels) to author tighten-only policies and run replays, backed by OpenTelemetry/Phoenix, Postgres, and MinIO.</li>
-              <li>Built the execution gateway routing 9 semantic actions to A* path-planning or RL control, hot-swapping 3 policy backends including CPU TorchScript/ONNX inference across a 5-service Docker deploy.</li>
+              <li>Built a <strong>physical AI agent</strong> for a Unitree G1 humanoid that fuses proprioception, LiDAR, and depth into a world model, routing Llama 3.1-planned actions to 8 per-task RL policies trained in Isaac Lab to 97%+ task success.</li>
+              <li>Engineered a 3-tier safety validator gating the agent between planning and execution in FastAPI, pairing LLM judges with human approval on high-risk actions to intercept every unsafe command in a 200-scenario falsification suite.</li>
+              <li>Developed a React 19/TypeScript operator console with 12 live panels for approvals, KPIs, and a WebRTC robot camera feed, deployed across a 7-service stack with OpenTelemetry/Phoenix trace storage.</li>
             </ul>
           </div>
         </li>
@@ -123,9 +124,9 @@
             <h3>Computer Vision Research Assistant</h3>
             <p class="timeline-org">UVA Engineering Link Lab · Charlottesville, VA</p>
             <ul>
-              <li>Built <strong>AriaData</strong>, a unified Python interface over Meta Project Aria's SDK and Machine Perception Services, loading eye-gaze, hand-tracking, and SLAM streams into timestamp-indexed pandas DataFrames.</li>
-              <li>Added lossless JSON serialization and a Rerun 3D timeline viewer for gaze points, 21-landmark hand poses, and wrist/palm trajectories.</li>
-              <li>Integrated hand-tracking data with Robosuite, mapping a human wrist's 3D pose onto a simulated Franka Panda arm for real-to-sim manipulation tests.</li>
+              <li>Built <strong>AriaData</strong>, a unified Python interface over Meta Project Aria's SDK and Machine Perception Services, loading 16 nanosecond-synchronized sensor streams into timestamp-indexed pandas DataFrames used by 5 researchers.</li>
+              <li>Added lossless JSON serialization and a Rerun 3D timeline viewer for gaze points, 21-landmark hand poses, and wrist/palm trajectories, giving the lab fast replay across 10+ GB of recordings.</li>
+              <li>Integrated hand-tracking data with Robosuite, mapping a human wrist's 3D pose onto a simulated Franka Panda arm and rendering offscreen MP4 runs for real-to-sim manipulation tests.</li>
             </ul>
           </div>
         </li>
@@ -133,11 +134,11 @@
           <div class="timeline-when">Jun 2025 – Aug 2025</div>
           <div class="timeline-body">
             <h3>Research Intern</h3>
-            <p class="timeline-org">HHMI Janelia Research Campus · Ashburn, VA</p>
+            <p class="timeline-org">Howard Hughes Medical Institute · Ashburn, VA</p>
             <ul>
               <li>Engineered a reproducible <strong>3D object-tracking system</strong> for neuroscience experiments using a UR3E robotic arm and four Emergent Vision cameras.</li>
-              <li>Developed an OpenCV camera-calibration pipeline with ChArUco boards and sparse-bundle adjustment, achieving sub-0.1 pixel re-projection error.</li>
-              <li>Trained and deployed a YOLOv8n model on a 1,000+ image dataset at sub-2ms inference, cutting workflow time by 20%.</li>
+              <li>Developed an OpenCV camera-calibration pipeline with ChArUco boards and sparse-bundle adjustment, achieving sub-0.1 pixel re-projection error for accurate 3D triangulation.</li>
+              <li>Trained and deployed a YOLOv8n model on a 1,000+ image dataset at sub-2ms GPU inference, automating the end-to-end training pipeline in Python to cut workflow time by 20%.</li>
             </ul>
           </div>
         </li>
@@ -148,8 +149,8 @@
             <p class="timeline-org">Fuel and Tire Saver Systems LLC · Sterling, VA</p>
             <ul>
               <li>Redesigned an <strong>internal JavaScript web app</strong> with a custom algorithm eliminating message-logging redundancy, cutting memory usage by 10%.</li>
-              <li>Sustained 95%+ uptime on mission-critical systems by resolving SQL synchronization, VirtualBox KVM, and payment-processing failures.</li>
-              <li>Built a socket-based system streaming real-time battery-voltage and nitrogen-concentration metrics from 5+ field devices to an admin dashboard.</li>
+              <li>Sustained 95%+ uptime on mission-critical Linux systems by root-causing SQL synchronization, VirtualBox/KVM process, and payment-processing server failures.</li>
+              <li>Built a socket-based service streaming real-time battery-voltage and nitrogen-concentration metrics from 5+ field devices over VPN to an internal monitoring dashboard at sub-second latency.</li>
             </ul>
           </div>
         </li>
@@ -168,7 +169,7 @@
             <h3>Baby Diagnostics</h3>
             <a class="card-link" href="https://github.com/razvannicolae/baby-diagnostics" target="_blank" rel="noopener" aria-label="GitHub">↗</a>
           </div>
-          <p>React + FastAPI mobile web app that lets NICU staff scan diagnostic test strips by phone. OpenCV matches median HSV values against calibrated references for pH, creatinine, and vitamin readings.</p>
+          <p>React + FastAPI mobile web app that lets UVA Hospital NICU staff scan diagnostic test strips by phone. OpenCV matches median HSV values against calibrated references at 90%+ accuracy.</p>
           <p class="card-extra">Secured with JWT auth, AES-256 PII encryption, and in-memory image handling (only SHA-256 hashes persist); streams Ollama explanations over WebSocket.</p>
           <ul class="tags">
             <li>React</li><li>TypeScript</li><li>FastAPI</li><li>OpenCV</li><li>PostgreSQL</li>
@@ -193,7 +194,7 @@
             <a class="card-link" href="https://github.com/razvannicolae/digital-human" target="_blank" rel="noopener" aria-label="GitHub">↗</a>
           </div>
           <p>Real-time conversational avatar system that lets users talk to an AI digital human, orchestrating Groq (Llama 3.3-70B), ElevenLabs speech, and Tavus/Daily.co video into one streaming pipeline.</p>
-          <p class="card-extra">WebSocket-driven Node/Express backend streams each turn end-to-end (LLM → speech → lip-sync) for low-latency replies.</p>
+          <p class="card-extra">WebSocket-driven Node/Express backend streams each turn end-to-end, with a React + TypeScript frontend that keeps turn-around latency low for concurrent users.</p>
           <ul class="tags">
             <li>React</li><li>TypeScript</li><li>Node/Express</li><li>WebSocket</li><li>Groq</li>
           </ul>
